@@ -1,0 +1,35 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "periodic-lt"
+description = "Numerical study of the Lieb-Thirring inequality for periodic potentials"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "David Gontier" }]
+keywords = ["Lieb-Thirring inequality", "periodic Schrodinger operators", "Bloch theory", "crystallization"]
+dependencies = ["numpy>=1.24", "scipy>=1.10"]
+dynamic = ["version"]
+
+[project.optional-dependencies]
+plot = ["matplotlib>=3.7"]
+dev = ["periodic-lt[plot]", "pytest>=7", "ruff"]
+
+[project.urls]
+Article = "https://doi.org/10.4171/ECR/18-1/8"
+Preprint = "https://arxiv.org/abs/2010.02981"
+Repository = "https://github.com/davidgontier/periodic-lieb-thirring"
+
+[tool.hatch.version]
+path = "src/periodic_lt/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/periodic_lt"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff.lint]
+select = ["B", "E", "F", "I", "NPY", "UP", "W"]

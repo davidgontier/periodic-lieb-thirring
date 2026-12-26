@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "The periodic Lieb-Thirring inequality: numerical code"
+type: software
+authors:
+  - family-names: Gontier
+    given-names: David
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/davidgontier/periodic-lieb-thirring"
+preferred-citation:
+  type: article
+  title: "The periodic Lieb-Thirring inequality"
+  authors:
+    - family-names: Frank
+      given-names: Rupert L.
+    - family-names: Gontier
+      given-names: David
+    - family-names: Lewin
+      given-names: Mathieu
+  journal: "Partial Differential Equations, Spectral Theory, and Mathematical Physics (EMS Series of Congress Reports)"
+  volume: 18
+  start: 135
+  end: 154
+  year: 2021
+  doi: 10.4171/ECR/18-1/8
